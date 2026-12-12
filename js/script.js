@@ -115,7 +115,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (targetNavLink) {
         if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
-          navLinks.forEach(link => link.classList.remove('active'));
+          navLinks.forEach(link => {
+            const href = link.getAttribute('href') || '';
+            if (href.startsWith('#')) {
+              link.classList.remove('active');
+            }
+          });
           targetNavLink.classList.add('active');
         }
       }
