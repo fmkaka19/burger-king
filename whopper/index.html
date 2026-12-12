@@ -40,11 +40,37 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://burger-king-nine-hazel.vercel.app/#organization",
+        "name": "FrySpot Guide",
+        "url": "https://burger-king-nine-hazel.vercel.app/",
+        "logo": "https://burger-king-nine-hazel.vercel.app/assets/logo.svg",
+        "description": "Independent guide to Burger King menu prices, calories and nutrition. Not affiliated with Burger King."
+      },
+      {
         "@type": "WebSite",
         "@id": "https://burger-king-nine-hazel.vercel.app/#website",
         "url": "https://burger-king-nine-hazel.vercel.app/",
-        "name": "Burger King Menu Guide",
+        "name": "FrySpot Guide",
         "description": "Independent guide to Burger King fries and Whopper menu, estimated prices, sizes, and official nutrition."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://burger-king-nine-hazel.vercel.app/whopper/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://burger-king-nine-hazel.vercel.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Burger King Whopper",
+            "item": "https://burger-king-nine-hazel.vercel.app/whopper/"
+          }
+        ]
       },
       {
         "@type": "WebPage",
@@ -870,3 +896,4 @@
 </body>
 
 </html>
+
