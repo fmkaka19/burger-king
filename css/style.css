@@ -236,14 +236,14 @@ h1, h2, h3, h4, h5, h6 {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 1.35rem;
+  gap: 1.1rem;
   list-style: none;
 }
 
 .nav-link {
   font-family: var(--font-heading);
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.925rem;
   color: var(--text-dark);
   padding: 0.5rem 0;
   position: relative;
@@ -1349,7 +1349,7 @@ h1, h2, h3, h4, h5, h6 {
    Responsive Breakpoints
    ========================================================================== */
 
-@media (max-width: 1024px) {
+@media (max-width: 1100px) {
   .hamburger-btn { display: flex; }
 
   .nav-menu {
@@ -1375,7 +1375,9 @@ h1, h2, h3, h4, h5, h6 {
 
   .nav-link { font-size: 1.2rem; }
   .nav-divider { width: 60%; height: 1px; }
+}
 
+@media (max-width: 1024px) {
   .hero-title { font-size: 2.5rem; }
   .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; }
   .hero-media { max-width: 600px; margin: 0 auto; }
